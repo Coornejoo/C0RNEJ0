@@ -115,6 +115,9 @@ Me enfoco en unir infraestructura y desarrollo de software: diseño y operación
 | **Asistente de Voz en Tiempo Real** | Pipeline conversacional de baja latencia con detección neuronal de voz (**Silero VAD** + *barge-in*), conversión vocal (**RVC**) e inferencia con LLMs. | `Python` `Silero VAD` `RVC` `LLM` |
 | **WakuShop** | Aplicación con arquitectura de persistencia poliglota combinando datos relacionales, documentales y caché en memoria desplegada sobre nube **AWS**. | `AWS` `PostgreSQL` `MongoDB` `Redis` |
 
+<!--
+Descomentar cuando Soporte de GitHub quite el flag de la cuenta (api.github.com/users/C0RNEJ0 deje de devolver 404):
+
 ---
 
 ## 📊 Estadísticas de GitHub
@@ -127,6 +130,7 @@ Me enfoco en unir infraestructura y desarrollo de software: diseño y operación
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=C0RNEJ0&hide_border=true&background=0D1117&ring=00D4FF&fire=00B4D8&currStreakLabel=00D4FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&locale=es" alt="Racha de GitHub de C0RNEJ0" />
 </div>
+-->
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0A2E4D,100:00B4D8&height=100&section=footer" width="100%" alt="Footer C0RNEJ0" />

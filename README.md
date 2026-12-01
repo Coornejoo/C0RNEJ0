@@ -37,17 +37,17 @@ Me enfoco en unir infraestructura y desarrollo de software: diseño y operación
   <table>
     <tr>
       <td align="center" width="240">
-        <img src="./assets/badges/aws-cloud-foundations.png" width="125" alt="AWS Academy Cloud Foundations" /><br />
+        <img src="https://images.credly.com/images/e3541a0c-dd4a-4820-8052-5001006efc85/blob" width="125" alt="AWS Academy Cloud Foundations" /><br />
         <b>AWS Academy</b><br />
         <sub>Cloud Foundations · <i>Trained</i></sub>
       </td>
       <td align="center" width="240">
-        <img src="./assets/badges/cisco-ccna-srwe.png" width="125" alt="Cisco CCNA: Switching, Routing & Wireless Essentials" /><br />
+        <img src="https://images.credly.com/images/f4ccdba9-dd65-4349-baad-8f05df116443/CCNASRWE__1_.png" width="125" alt="Cisco CCNA: Switching, Routing & Wireless Essentials" /><br />
         <b>Cisco Verified</b><br />
         <sub>CCNA: Switching, Routing &amp; Wireless Essentials</sub>
       </td>
       <td align="center" width="240">
-        <img src="./assets/badges/cisco-network-technician.png" width="125" alt="Cisco Network Technician Career Path" /><br />
+        <img src="https://images.credly.com/images/978f88dc-c247-4093-9d39-6efac3651297/image.png" width="125" alt="Cisco Network Technician Career Path" /><br />
         <b>Cisco Verified</b><br />
         <sub>Network Technician Career Path</sub>
       </td>
@@ -55,22 +55,22 @@ Me enfoco en unir infraestructura y desarrollo de software: diseño y operación
     <tr>
       <td align="center" width="240">
         <a href="https://www.credly.com/badges/5208a7db-efde-43e3-9e53-da20600cae84">
-          <img src="./assets/badges/cisco-endpoint-security.png" width="125" alt="Cisco Endpoint Security" />
+          <img src="https://images.credly.com/images/0ca5f542-fb5e-4a22-9b7a-c1a1ce4c3db7/EndpointSecurity.png" width="125" alt="Cisco Endpoint Security" />
         </a><br />
         <b>Cisco Verified</b><br />
         <sub>Endpoint Security · Nov 2026</sub><br />
-        <sub><a href="https://www.credly.com/badges/5208a7db-efde-43e3-9e53-da20600cae84">Verificar en Credly</a> · <a href="./assets/certificates/cisco-endpoint-security.pdf">Certificado PDF</a></sub>
+        <sub><a href="https://www.credly.com/badges/5208a7db-efde-43e3-9e53-da20600cae84">Verificar en Credly</a> · <a href="https://github.com/C0RNEJ0/C0RNEJ0/blob/main/assets/certificates/cisco-endpoint-security.pdf">Certificado PDF</a></sub>
       </td>
       <td align="center" width="240">
         <a href="https://www.credly.com/badges/8e2167da-9436-41ba-86b0-41ab4adafe26">
-          <img src="./assets/badges/cisco-intro-cybersecurity.png" width="125" alt="Cisco Introduction to Cybersecurity" />
+          <img src="https://images.credly.com/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" width="125" alt="Cisco Introduction to Cybersecurity" />
         </a><br />
         <b>Cisco Verified</b><br />
         <sub>Introduction to Cybersecurity · Oct 2026</sub><br />
-        <sub><a href="https://www.credly.com/badges/8e2167da-9436-41ba-86b0-41ab4adafe26">Verificar en Credly</a> · <a href="./assets/certificates/cisco-introduction-to-cybersecurity.pdf">Certificado PDF</a></sub>
+        <sub><a href="https://www.credly.com/badges/8e2167da-9436-41ba-86b0-41ab4adafe26">Verificar en Credly</a> · <a href="https://github.com/C0RNEJ0/C0RNEJ0/blob/main/assets/certificates/cisco-introduction-to-cybersecurity.pdf">Certificado PDF</a></sub>
       </td>
       <td align="center" width="240">
-        <img src="./assets/badges/cisco-learn-a-thon-2025.png" width="125" alt="Cisco Learn-A-Thon Participant 2025" /><br />
+        <img src="https://images.credly.com/images/8bf3e17f-1982-4539-a1f7-ba85c749407a/blob" width="125" alt="Cisco Learn-A-Thon Participant 2025" /><br />
         <b>Cisco Networking Academy</b><br />
         <sub>Learn-A-Thon Participant 2025</sub>
       </td>
